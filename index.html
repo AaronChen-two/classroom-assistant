@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>教师课堂助手</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>教师课堂助手</h1>
+    </header>
+
+    <main>
+        <section id="group-scoring">
+            <h2>小组积分</h2>
+            <div class="input-section">
+                <input type="text" id="group-name-input" placeholder="输入小组名">
+                <button id="add-group-btn">添加小组</button>
+            </div>
+            <div id="groups-container">
+                <!-- Group score cards will be inserted here by JavaScript -->
+            </div>
+            <button id="clear-all-groups-btn" class="clear-button">清空所有小组</button>
+        </section>
+
+        <section id="classroom-records">
+            <h2>课堂记录</h2>
+            <div class="input-section">
+                <input type="text" id="student-name-input" placeholder="学生姓名">
+                <input type="text" id="remark-input" placeholder="备注">
+                <button id="add-record-btn">添加记录</button>
+            </div>
+            <ul id="records-list">
+                <!-- Classroom records will be inserted here by JavaScript -->
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
